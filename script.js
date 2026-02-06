@@ -4,7 +4,7 @@ async function fetchWeather() {
   const weatherDataSection = document.getElementById("weather-data");
   weatherDataSection.style.display = "block";
 
-  const apiKey = "492257e2751afbe24a9446795f65d001"
+  const apiKey = "..."
 
   if (searchInput == "") {
     weatherDataSection.innerHTML = `
